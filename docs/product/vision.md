@@ -1,60 +1,67 @@
-
-# Visão do Produto — Soft Agente
+# Visão do Produto — Soft-Agent
 
 ## 1. Introdução
 
-O Soft Agente é um agente de Inteligência Artificial projetado para atuar como mentor técnico durante o desenvolvimento de software.
+O Soft-Agent é um agente de Inteligência Artificial integrado ao VS Code e projetado para atuar como mentor técnico no desenvolvimento de software Java.
 
-O produto parte da ideia de que aprender Engenharia de Software exige mais do que obter respostas ou gerar código. É necessário compreender problemas, interpretar requisitos, avaliar alternativas, tomar decisões e validar soluções.
-
-O agente deverá acompanhar esse processo, oferecendo orientação contextual e intervenções pedagógicas de acordo com a etapa de desenvolvimento.
+O produto parte da ideia de que aprender Engenharia de Software exige compreender problemas, interpretar requisitos, avaliar alternativas, tomar decisões e validar soluções, não apenas obter código.
 
 ## 2. Problema
 
-Ferramentas de Inteligência Artificial voltadas à programação podem acelerar significativamente o desenvolvimento, mas também podem estimular uma dependência excessiva quando entregam soluções completas sem promover a compreensão.
+Ferramentas de programação com IA podem acelerar o desenvolvimento, mas também podem estimular dependência excessiva quando entregam soluções completas sem promover compreensão.
 
-Entre os problemas identificados estão:
+Problemas observados:
 
-- Dificuldade em compreender códigos gerados automaticamente.
-- Dependência de sugestões de IA para resolver problemas simples.
-- Pouca compreensão das decisões arquiteturais.
-- Implementações sem análise adequada dos requisitos.
-- Dificuldade em identificar e corrigir erros de maneira independente.
-- Ausência de um processo estruturado de aprendizagem durante projetos reais.
+- dificuldade para entender código gerado automaticamente;
+- dependência de sugestões para problemas simples;
+- pouca compreensão de decisões arquiteturais;
+- implementação sem análise adequada de requisitos;
+- dificuldade em depurar de maneira independente;
+- ausência de mentoria contextual em projetos reais.
 
 ## 3. Visão
 
-Construir um ambiente de mentoria inteligente capaz de acompanhar o ciclo de desenvolvimento de software, promovendo aprendizado contínuo, pensamento crítico e autonomia técnica.
+Construir um agente que acompanhe o ciclo de desenvolvimento, promovendo aprendizado contínuo, pensamento crítico e autonomia técnica em projetos Java.
 
 ## 4. Público-alvo
 
-O Soft Agente será direcionado principalmente a:
-
-- Estudantes de programação e Engenharia de Software.
-- Desenvolvedores iniciantes.
-- Desenvolvedores em processo de aperfeiçoamento técnico.
-- Pessoas que desejam aprender por meio de projetos práticos.
+- desenvolvedores iniciantes e intermediários;
+- estudantes de programação ou Engenharia de Software;
+- profissionais em aperfeiçoamento técnico;
+- pessoas que aprendem por meio de projetos práticos.
 
 ## 5. Proposta de valor
 
-Oferecer orientação técnica e pedagógica integrada ao fluxo de desenvolvimento, utilizando o contexto do projeto para ensinar conceitos e estimular decisões fundamentadas.
+O Soft-Agent oferece orientação técnica integrada ao fluxo do VS Code, usando o contexto autorizado do arquivo aberto, arquivos relacionados e documentação existente.
 
-O agente deverá compreender não apenas o código, mas também os requisitos, as regras de negócio, a arquitetura e os objetivos de aprendizagem.
+As respostas devem distinguir fatos, evidências, opiniões e sugestões de estilo, além de apresentar alternativas e consequências técnicas.
 
 ## 6. Diferenciais
 
 - Mentoria contextual durante o desenvolvimento.
-- Intervenções pedagógicas proativas.
-- Sistema progressivo de dicas.
-- Respeito à autonomia do desenvolvedor.
-- Integração entre documentação e implementação.
-- Acompanhamento do progresso técnico.
-- Orientação baseada em evidências do projeto.
+- Análise manual e monitoramento orientado a eventos configuráveis.
+- Assistência adaptativa sem aplicação automática.
+- Reconhecimento de boas práticas e não apenas de problemas.
+- Recomendações com justificativa e alternativas.
+- Controle explícito sobre transmissão de dados e operações.
+- Preparação de refatorações como diffs revisáveis.
 
-## 7. Princípio central
+## 7. Princípios pedagógicos
 
-O Soft Agente deve ensinar o desenvolvedor a construir software, e não simplesmente construir software em seu lugar.
+- A compreensão deve preceder a implementação.
+- O desenvolvedor permanece responsável pelas decisões técnicas.
+- Explicações devem ter nível ajustável.
+- Soluções completas devem ser limitadas pelo modo escolhido e pela aprovação do desenvolvedor.
+- O agente deve estimular perguntas e análise de trade-offs.
 
-## 8. Critério de sucesso
+## 8. Critérios gerais de sucesso
 
-O sucesso do produto não deverá ser medido apenas pela velocidade de implementação, mas também pela capacidade do desenvolvedor de compreender, explicar, validar e modificar autonomamente as soluções construídas.
+O Soft-Agent será bem-sucedido quando permitir que desenvolvedores:
+
+1. compreendam problemas e decisões existentes no código Java;
+2. avaliem alternativas em vez de aceitarem respostas prontas;
+3. revisem alterações propostas antes da aplicação;
+4. utilizem testes como evidência adicional de preservação comportamental;
+5. desenvolvam soluções com maior autonomia e controle sobre dados.
+
+As métricas quantitativas finais deverão ser estabelecidas na fase de arquitetura e validação.
